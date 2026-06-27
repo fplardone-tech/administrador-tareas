@@ -23,3 +23,7 @@ Próximamente.
 ## Contribuciones
 
 Las contribuciones son bienvenidas. Por favor abrí un issue antes de enviar un PR.
+
+## Licencia
+
+MIT © Federico Lardone
